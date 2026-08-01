@@ -22,6 +22,9 @@ const skillCategories = [
       { name: "JavaScript", icon: <FaJs className={iconClass} /> },
       { name: "React.js", icon: <FaReact className={iconClass} /> },
       { name: "Vite", icon: <SiVite className={iconClass} /> },
+      { name: "Tailwind CSS", icon: <SiTailwindcss className={iconClass} /> },
+      { name: "Chart.js", icon: <SiChartdotjs className={iconClass} /> },
+      { name: "Axios", icon: <SiAxios className={iconClass} /> },
     ]
   },
   {
@@ -30,6 +33,7 @@ const skillCategories = [
       { name: "Node.js", icon: <FaNodeJs className={iconClass} /> },
       { name: "Express.js", icon: <SiExpress className={iconClass} /> },
       { name: "PHP", icon: <FaPhp className={iconClass} /> },
+      { name: "JWT Auth", icon: <SiJsonwebtokens className={iconClass} /> },
     ]
   },
   {
@@ -46,15 +50,6 @@ const skillCategories = [
       { name: "Git", icon: <FaGitAlt className={iconClass} /> },
       { name: "GitHub", icon: <FaGithub className={iconClass} /> },
       { name: "VS Code", icon: <VscVscode className={iconClass} /> },
-    ]
-  },
-  {
-    category: "Tambahan",
-    skills: [
-      { name: "Chart.js", icon: <SiChartdotjs className={iconClass} /> },
-      { name: "Tailwind CSS", icon: <SiTailwindcss className={iconClass} /> },
-      { name: "Axios", icon: <SiAxios className={iconClass} /> },
-      { name: "JWT Auth", icon: <SiJsonwebtokens className={iconClass} /> },
       { name: "Vercel", icon: <SiVercel className={iconClass} /> },
     ]
   }

@@ -21,9 +21,9 @@ const projectsData = [
     description:
       "A full-stack financial management and accounting information system for SMF-IK built with a monorepo architecture. Features comprehensive general ledger (Buku Besar) and auxiliary ledger (Buku Kecil) dashboards, interactive financial analytics, and secure role-based authentication.",
     tags: ["React", "Node.js", "Express.js", "MariaDB", "Vite", "REST API", "Tailwind CSS"],
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop",
+    image: "/goledger.jpg",
     codeLink: "https://github.com/talaganteng/goledger",
-    demoLink: "https://goledger.vercel.app",
+    demoLink: "https://goledger-rho.vercel.app/",
     featured: true,
   }
 ];
