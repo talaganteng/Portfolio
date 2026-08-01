@@ -1,5 +1,5 @@
 import { FaJava, FaPython, FaHtml5, FaCss3Alt, FaJs, FaReact, FaPhp, FaNodeJs, FaGitAlt, FaGithub } from 'react-icons/fa6';
-import { SiC, SiCplusplus, SiVite, SiMysql, SiMariadb, SiPostgresql, SiExpress } from 'react-icons/si';
+import { SiC, SiCplusplus, SiVite, SiMysql, SiMariadb, SiPostgresql, SiExpress, SiChartdotjs, SiTailwindcss, SiAxios, SiJsonwebtokens, SiVercel } from 'react-icons/si';
 import { VscVscode } from 'react-icons/vsc';
 
 const iconClass = "w-10 h-10 mb-3 text-brand-blue dark:text-blue-400";
@@ -46,6 +46,16 @@ const skillCategories = [
       { name: "Git", icon: <FaGitAlt className={iconClass} /> },
       { name: "GitHub", icon: <FaGithub className={iconClass} /> },
       { name: "VS Code", icon: <VscVscode className={iconClass} /> },
+    ]
+  },
+  {
+    category: "Tambahan",
+    skills: [
+      { name: "Chart.js", icon: <SiChartdotjs className={iconClass} /> },
+      { name: "Tailwind CSS", icon: <SiTailwindcss className={iconClass} /> },
+      { name: "Axios", icon: <SiAxios className={iconClass} /> },
+      { name: "JWT Auth", icon: <SiJsonwebtokens className={iconClass} /> },
+      { name: "Vercel", icon: <SiVercel className={iconClass} /> },
     ]
   }
 ];

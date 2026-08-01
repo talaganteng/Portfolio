@@ -58,7 +58,7 @@ export default function Contact() {
 
             {/* Resume */}
             <a 
-              href="/cv.pdf" 
+              href="/CV_Athallah_Abrar_Duano.pdf" 
               download="CV_Athallah_Abrar_Duano.pdf"
               className="flex items-center gap-4 p-4 rounded-xl bg-gray-50 hover:bg-gray-100 dark:bg-gray-800/50 dark:hover:bg-gray-700/50 border border-gray-200 dark:border-gray-700 transition-colors duration-300 group"
             >

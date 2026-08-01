@@ -13,6 +13,18 @@ const projectsData = [
     codeLink: "https://github.com/talaganteng/siapaja",
     demoLink: "https://siapaja.vercel.app",
     featured: true,
+  },
+  {
+    id: 2,
+    title: "GoLedger",
+    category: "Web",
+    description:
+      "A full-stack financial management and accounting information system for SMF-IK built with a monorepo architecture. Features comprehensive general ledger (Buku Besar) and auxiliary ledger (Buku Kecil) dashboards, interactive financial analytics, and secure role-based authentication.",
+    tags: ["React", "Node.js", "Express.js", "MariaDB", "Vite", "REST API", "Tailwind CSS"],
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop",
+    codeLink: "https://github.com/talaganteng/goledger",
+    demoLink: "https://goledger.vercel.app",
+    featured: true,
   }
 ];
 
