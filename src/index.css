@@ -1,34 +1,81 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand-dark: #0B1A28;
-  --color-brand-blue: #4080D0;
-  --color-brand-light: #F4F7FB;
-  --font-sans: "Inter", sans-serif;
+  --color-canvas-light: #FFFFFF;
+  --color-surface-light: #F8FBFF;
+  --color-tint-blue: #EFF6FF;
+  --color-ink-light: #0F172A;
+  --color-muted-light: #475569;
+  --color-border-light: #DCE8F8;
+
+  --color-canvas-dark: #0B0F14;
+  --color-surface-dark: #121821;
+  --color-ink-dark: #F3F4F6;
+  --color-muted-dark: #9CA3AF;
+  --color-border-dark: #1F2937;
+
+  --color-accent: #2563EB;
+  --color-accent-dark: #60A5FA;
+
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
 @custom-variant dark (&:is(.dark *));
 
 @layer base {
-  body {
-    @apply font-sans antialiased text-brand-dark bg-white transition-colors duration-300;
+  html {
+    font-family: var(--font-sans);
   }
-  
-  .dark body {
-    @apply bg-gray-900 text-gray-100;
-  }
-}
 
-@layer components {
-  .btn-primary {
-    @apply px-6 py-2.5 bg-brand-blue text-white font-medium rounded-md hover:bg-blue-600 transition-colors shadow-sm;
+  body {
+    background-color: var(--color-canvas-light);
+    color: var(--color-ink-light);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 200ms ease, color 200ms ease;
   }
-  
-  .nav-link {
-    @apply text-sm font-medium text-gray-600 hover:text-brand-blue transition-colors dark:text-gray-300 dark:hover:text-blue-400;
+
+  .dark body {
+    background-color: var(--color-canvas-dark);
+    color: var(--color-ink-dark);
   }
-  
-  .glass-card {
-    @apply bg-white/70 backdrop-blur-md border border-gray-100 shadow-sm rounded-xl p-6 hover:shadow-md transition-shadow dark:bg-gray-800/70 dark:border-gray-700;
+
+  a[href],
+  button:not(:disabled),
+  summary,
+  select,
+  label[for],
+  [role="button"],
+  [role="tab"],
+  [role="switch"] {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  .dark :focus-visible {
+    outline-color: var(--color-accent-dark);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 }

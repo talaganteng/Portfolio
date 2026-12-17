@@ -1,73 +1,90 @@
 import { FaEnvelope, FaLinkedin, FaGithub, FaWhatsapp, FaFilePdf } from 'react-icons/fa6';
 
+const contactLinks = [
+  {
+    label: 'Email',
+    value: 'taladuano@gmail.com',
+    href: 'mailto:taladuano@gmail.com',
+    Icon: FaEnvelope,
+    external: false,
+  },
+  {
+    label: 'LinkedIn',
+    value: 'Athallah Abrar Duano',
+    href: 'https://www.linkedin.com/in/athallah-abrar-duano',
+    Icon: FaLinkedin,
+    external: true,
+  },
+  {
+    label: 'GitHub',
+    value: 'github.com/talaganteng',
+    href: 'https://github.com/talaganteng',
+    Icon: FaGithub,
+    external: true,
+  },
+  {
+    label: 'WhatsApp',
+    value: '(+62) 851-7339-6091',
+    href: 'https://wa.me/6285173396091',
+    Icon: FaWhatsapp,
+    external: true,
+  },
+];
+
 export default function Contact() {
   return (
-    <section id="contact" className="py-20 relative z-10 bg-white dark:bg-gray-900 transition-colors duration-300">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-center">
-        
-        {/* Contact Information Card */}
-        <div className="glass-card relative p-8 md:p-12 max-w-xl w-full">
+    <section
+      id="contact"
+      className="scroll-mt-16 py-20 border-t border-border-light dark:border-border-dark"
+    >
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
+          <div className="md:col-span-5">
+            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-ink-light dark:text-ink-dark">
+              Contact Information
+            </h2>
+            <p className="mt-3 text-base text-muted-light dark:text-muted-dark leading-relaxed">
+              Feel free to reach out through any of these platforms.
+            </p>
+            <div className="mt-6">
+              <a
+                href="/CV_Athallah_Abrar_Duano.pdf"
+                download="CV_Athallah_Abrar_Duano.pdf"
+                className="inline-flex items-center gap-2.5 min-h-[44px] px-5 py-2.5 rounded-lg bg-accent hover:bg-blue-700 active:bg-blue-800 dark:bg-accent-dark dark:text-gray-950 dark:hover:bg-blue-300 text-white text-sm font-semibold transition-colors"
+              >
+                <FaFilePdf className="w-4 h-4 shrink-0" aria-hidden="true" />
+                <span>Download My Resume</span>
+              </a>
+            </div>
+          </div>
 
-          <h2 className="text-3xl font-serif font-bold text-brand-dark dark:text-white mb-4">Contact Information</h2>
-          <p className="text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
-            Feel free to reach out through any of these platforms.
-          </p>
-
-          <div className="flex flex-col gap-4">
-            {/* Email */}
-            <a 
-              href="mailto:taladuano@gmail.com" 
-              className="flex items-center gap-4 p-4 rounded-xl bg-gray-50 hover:bg-gray-100 dark:bg-gray-800/50 dark:hover:bg-gray-700/50 border border-gray-200 dark:border-gray-700 transition-colors duration-300 group"
-            >
-              <FaEnvelope className="text-yellow-500 text-xl group-hover:scale-110 transition-transform" />
-              <span className="font-medium text-brand-dark dark:text-gray-200">taladuano@gmail.com</span>
-            </a>
-
-            {/* LinkedIn */}
-            <a 
-              href="https://www.linkedin.com/in/athallah-duano-362a5231b?utm_source=share_via&utm_content=profile&utm_medium=member_ios" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="flex items-center gap-4 p-4 rounded-xl bg-gray-50 hover:bg-gray-100 dark:bg-gray-800/50 dark:hover:bg-gray-700/50 border border-gray-200 dark:border-gray-700 transition-colors duration-300 group"
-            >
-              <FaLinkedin className="text-yellow-500 text-xl group-hover:scale-110 transition-transform" />
-              <span className="font-medium text-brand-dark dark:text-gray-200">LinkedIn</span>
-            </a>
-
-            {/* GitHub */}
-            <a 
-              href="https://github.com/talaganteng" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="flex items-center gap-4 p-4 rounded-xl bg-gray-50 hover:bg-gray-100 dark:bg-gray-800/50 dark:hover:bg-gray-700/50 border border-gray-200 dark:border-gray-700 transition-colors duration-300 group"
-            >
-              <FaGithub className="text-yellow-500 text-xl group-hover:scale-110 transition-transform" />
-              <span className="font-medium text-brand-dark dark:text-gray-200">GitHub</span>
-            </a>
-
-            {/* WhatsApp */}
-            <a 
-              href="https://wa.me/6285173396091" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="flex items-center gap-4 p-4 rounded-xl bg-gray-50 hover:bg-gray-100 dark:bg-gray-800/50 dark:hover:bg-gray-700/50 border border-gray-200 dark:border-gray-700 transition-colors duration-300 group"
-            >
-              <FaWhatsapp className="text-yellow-500 text-xl group-hover:scale-110 transition-transform" />
-              <span className="font-medium text-brand-dark dark:text-gray-200">(+62) 851-7339‑6091</span>
-            </a>
-
-            {/* Resume */}
-            <a 
-              href="/CV_Athallah_Abrar_Duano.pdf" 
-              download="CV_Athallah_Abrar_Duano.pdf"
-              className="flex items-center gap-4 p-4 rounded-xl bg-gray-50 hover:bg-gray-100 dark:bg-gray-800/50 dark:hover:bg-gray-700/50 border border-gray-200 dark:border-gray-700 transition-colors duration-300 group"
-            >
-              <FaFilePdf className="text-yellow-500 text-xl group-hover:scale-110 transition-transform" />
-              <span className="font-medium text-brand-dark dark:text-gray-200">Download My Resume</span>
-            </a>
+          <div className="md:col-span-7">
+            <ul className="divide-y divide-border-light dark:divide-border-dark rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark overflow-hidden">
+              {contactLinks.map(({ label, value, href, Icon, external }) => (
+                <li key={label}>
+                  <a
+                    href={href}
+                    {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                    className="flex items-center justify-between gap-4 px-5 py-4 min-h-[56px] hover:bg-tint-blue dark:hover:bg-canvas-dark transition-colors group"
+                  >
+                    <span className="inline-flex items-center gap-3.5 min-w-0">
+                      <Icon
+                        className="w-4 h-4 shrink-0 text-accent dark:text-accent-dark"
+                        aria-hidden="true"
+                      />
+                      <span className="text-sm font-medium text-muted-light dark:text-muted-dark">
+                        {label}
+                      </span>
+                    </span>
+                    <span className="text-sm font-medium text-ink-light dark:text-ink-dark group-hover:text-accent dark:group-hover:text-accent-dark transition-colors truncate">
+                      {value}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
-
       </div>
     </section>
   );

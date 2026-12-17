@@ -1,38 +1,32 @@
-import { Moon, Sun } from 'lucide-react';
 import { useEffect, useState } from 'react';
+import { Moon, Sun } from 'lucide-react';
 
 export default function ThemeToggle() {
   const [isDark, setIsDark] = useState(false);
 
   useEffect(() => {
-    if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-      setIsDark(true);
-      document.documentElement.classList.add('dark');
-    } else {
-      setIsDark(false);
-      document.documentElement.classList.remove('dark');
-    }
+    // Default to light mode unless the user explicitly saved dark mode.
+    const savedDark = localStorage.theme === 'dark';
+    setIsDark(savedDark);
+    document.documentElement.classList.toggle('dark', savedDark);
   }, []);
 
   const toggleTheme = () => {
-    if (isDark) {
-      document.documentElement.classList.remove('dark');
-      localStorage.theme = 'light';
-      setIsDark(false);
-    } else {
-      document.documentElement.classList.add('dark');
-      localStorage.theme = 'dark';
-      setIsDark(true);
-    }
+    const nextDark = !isDark;
+    document.documentElement.classList.toggle('dark', nextDark);
+    localStorage.theme = nextDark ? 'dark' : 'light';
+    setIsDark(nextDark);
   };
 
   return (
     <button
+      type="button"
       onClick={toggleTheme}
-      className="p-2 text-gray-500 hover:text-brand-blue dark:text-gray-400 dark:hover:text-blue-400 transition-colors"
-      aria-label="Toggle theme"
+      className="inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-lg text-muted-light dark:text-muted-dark hover:text-accent dark:hover:text-accent-dark hover:bg-tint-blue dark:hover:bg-gray-800 transition-colors"
+      aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+      aria-pressed={isDark}
     >
-      {isDark ? <Sun size={20} /> : <Moon size={20} />}
+      {isDark ? <Sun size={18} aria-hidden="true" /> : <Moon size={18} aria-hidden="true" />}
     </button>
   );
 }

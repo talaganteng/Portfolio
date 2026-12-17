@@ -1,27 +1,46 @@
 import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa6';
 
+const socialLinks = [
+  {
+    label: 'LinkedIn',
+    href: 'https://www.linkedin.com/in/athallah-abrar-duano',
+    Icon: FaLinkedin,
+    external: true,
+  },
+  {
+    label: 'Email',
+    href: 'mailto:taladuano@gmail.com',
+    Icon: FaEnvelope,
+    external: false,
+  },
+  {
+    label: 'GitHub',
+    href: 'https://github.com/talaganteng',
+    Icon: FaGithub,
+    external: true,
+  },
+];
+
 export default function Footer() {
   return (
-    <footer className="border-t border-gray-100 dark:border-gray-800 bg-white/50 dark:bg-gray-900/50 py-8 relative z-10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-start items-center">
-          
-          {/* Left - Social Links */}
-          <div className="flex space-x-6">
-            <a href="https://www.linkedin.com/in/athallah-duano-362a5231b?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-brand-blue dark:text-gray-400 dark:hover:text-blue-400 transition-colors">
-              <span className="sr-only">LinkedIn</span>
-              <FaLinkedin size={24} />
-            </a>
-            <a href="mailto:taladuano@gmail.com" className="text-gray-500 hover:text-brand-blue dark:text-gray-400 dark:hover:text-blue-400 transition-colors">
-              <span className="sr-only">Email</span>
-              <FaEnvelope size={24} />
-            </a>
-            <a href="https://github.com/talaganteng" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-brand-blue dark:text-gray-400 dark:hover:text-blue-400 transition-colors">
-              <span className="sr-only">GitHub</span>
-              <FaGithub size={24} />
-            </a>
-          </div>
+    <footer className="border-t border-border-light dark:border-border-dark py-8">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p className="text-sm text-muted-light dark:text-muted-dark">
+          Athallah Abrar Duano
+        </p>
 
+        <div className="flex items-center gap-1">
+          {socialLinks.map(({ label, href, Icon, external }) => (
+            <a
+              key={label}
+              href={href}
+              {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+              aria-label={label}
+              className="inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-lg text-muted-light dark:text-muted-dark hover:text-accent dark:hover:text-accent-dark hover:bg-tint-blue dark:hover:bg-gray-800 transition-colors"
+            >
+              <Icon className="w-5 h-5" aria-hidden="true" />
+            </a>
+          ))}
         </div>
       </div>
     </footer>

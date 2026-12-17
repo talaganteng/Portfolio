@@ -1,45 +1,43 @@
 export default function Hero() {
   return (
-    <section id="home" className="pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden relative">
-      {/* Background decoration (Abstract shapes similar to reference) */}
-      <div className="absolute top-20 left-10 w-64 h-64 bg-brand-light rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob dark:bg-gray-800 dark:mix-blend-normal"></div>
-      <div className="absolute top-40 right-10 w-72 h-72 bg-blue-50 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-2000 dark:bg-gray-800/50 dark:mix-blend-normal"></div>
-      
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-          
-          {/* Left Column - Text Content */}
-          <div className="order-2 md:order-1 flex flex-col justify-center">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-brand-dark to-brand-blue dark:from-white dark:to-blue-400 leading-tight mb-4 py-2">
+    <section id="home" className="scroll-mt-16 pt-14 pb-20 md:pt-24 md:pb-28">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 items-center">
+          <div className="md:col-span-7 order-2 md:order-1">
+            <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-ink-light dark:text-ink-dark leading-[1.15]">
               Athallah Abrar Duano
             </h1>
-            <h2 className="text-xl md:text-2xl font-medium text-gray-700 dark:text-gray-300 mb-6">
+            <p className="mt-3 text-lg sm:text-xl font-medium text-accent dark:text-accent-dark">
               Undergraduate Informatics Student at UPN &quot;Veteran&quot; Jakarta
-            </h2>
-            <p className="text-lg text-gray-600 dark:text-gray-400 mb-8 max-w-lg leading-relaxed">
-              An Informatics student at Universitas Pembangunan Nasional &quot;Veteran&quot; Jakarta with a strong passion for software engineering, modern web technologies, and backend development. Always eager to explore new tools and build efficient solutions for real-world problems.
             </p>
-            <div className="flex space-x-4">
-              <a href="#projects" className="btn-primary">
+            <p className="mt-5 text-base sm:text-lg text-muted-light dark:text-muted-dark leading-relaxed max-w-xl">
+              An Informatics student at Universitas Pembangunan Nasional &quot;Veteran&quot; Jakarta
+              with a strong passion for software engineering, modern web technologies, and backend
+              development. Always eager to explore new tools and build efficient solutions for
+              real-world problems.
+            </p>
+            <div className="mt-8">
+              <a
+                href="#projects"
+                className="inline-flex items-center justify-center min-h-[44px] px-6 py-3 rounded-lg bg-accent hover:bg-blue-700 active:bg-blue-800 dark:bg-accent-dark dark:text-gray-950 dark:hover:bg-blue-300 text-white text-sm font-semibold transition-colors"
+              >
                 View My Work
               </a>
             </div>
           </div>
 
-          {/* Right Column - Image */}
-            <div className="relative flex justify-center items-center">
-              <div className="relative rounded-full overflow-hidden shadow-2xl bg-white dark:bg-gray-800 p-2 border-4 border-white dark:border-gray-800 w-72 h-72 md:w-80 md:h-80 lg:w-96 lg:h-96 z-10">
-                <img 
-                  src="/profile.jpg" 
-                  alt="Athallah Abrar Duano" 
-                  className="w-full h-full object-cover rounded-full"
-                />
-              </div>
-              {/* Geometric accents */}
-              <div className="absolute -z-0 bottom-4 right-8 md:right-16 w-32 h-32 bg-brand-light dark:bg-gray-700 rounded-full mix-blend-multiply dark:mix-blend-normal"></div>
-              <div className="absolute -z-0 top-4 left-8 md:left-16 w-24 h-24 bg-blue-100 dark:bg-gray-800 rounded-full mix-blend-multiply dark:mix-blend-normal"></div>
+          <div className="md:col-span-5 order-1 md:order-2 flex justify-start md:justify-end">
+            <div className="w-48 h-48 sm:w-60 sm:h-60 md:w-72 md:h-72 rounded-2xl overflow-hidden border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark">
+              <img
+                src="/profile.jpg"
+                alt="Athallah Abrar Duano"
+                width="288"
+                height="288"
+                fetchPriority="high"
+                className="w-full h-full object-cover"
+              />
             </div>
-
+          </div>
         </div>
       </div>
     </section>
